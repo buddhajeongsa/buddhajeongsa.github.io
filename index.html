@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>김포 붓다정사 · 지월스님</title>
+<meta name="description" content="김포 붓다정사 · 지월스님 공식 홈페이지. 2027 정미년 새해 인사와 함께 무료 명상 웹앱, 유튜브 ‘붓다정사’, 인스타그램, 네이버 블로그, 법회 안내와 오시는 길을 전합니다.">
+<meta name="theme-color" content="#06111d">
+<link rel="canonical" href="https://buddhajeongsa.github.io/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="김포 붓다정사 · 지월스님">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="김포 붓다정사 · 지월스님 — 2027 정미년">
+<meta property="og:description" content="고요한 달빛처럼 평온한 새해. 올 한 해도 건강과 평안이 늘 함께하시길 바랍니다.">
+<meta property="og:url" content="https://buddhajeongsa.github.io/">
+<meta property="og:image" content="https://buddhajeongsa.github.io/hero-2027.png">
+<meta property="og:image:width" content="1344">
+<meta property="og:image:height" content="756">
+<meta property="og:image:alt" content="달빛이 내려앉은 밤 연못과 분홍 연꽃 수채화">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="김포 붓다정사 · 지월스님 — 2027 정미년">
+<meta name="twitter:description" content="고요한 달빛처럼 평온한 새해. 올 한 해도 건강과 평안이 늘 함께하시길 바랍니다.">
+<meta name="twitter:image" content="https://buddhajeongsa.github.io/hero-2027.png">
+
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --night-0:#050e18;
+  --night-1:#06111d;
+  --night-2:#0b1d30;
+  --cream:#f7f2e6;
+  --cream-2:#dbe3ec;
+  --muted:#9fb2c6;
+  --gold:#d8c69c;
+  --gold-hi:#f0dfb7;
+  --gold-line:rgba(216,198,156,.24);
+  --lotus:#e9a7b4;
+  --seal:#bf3f38;
+  --card:rgba(255,255,255,.055);
+  --radius:20px;
+  --serif:'Noto Serif KR','Nanum Myeongjo','Batang',serif;
+  --sans:'Noto Sans KR','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:var(--sans);
+  color:var(--cream);
+  line-height:1.7;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased;
+  background-color:var(--night-1);
+  background-image:
+    radial-gradient(1100px 520px at 88% -120px, rgba(48,92,132,.36), transparent 62%),
+    radial-gradient(900px 520px at -5% 46%, rgba(28,62,92,.26), transparent 62%),
+    linear-gradient(180deg,#06111d 0%,#081827 32%,#071421 64%,#050e18 100%);
+  background-repeat:no-repeat;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+svg{display:block}
+.wrap{width:min(1120px,100% - 44px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#111;padding:10px 16px;z-index:100;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px;border-radius:8px}
+
+/* ───────── 헤더 ───────── */
+.site-header{
+  position:fixed;inset:0 0 auto 0;z-index:50;
+  background:linear-gradient(180deg,rgba(5,14,24,.82) 0%,rgba(5,14,24,.42) 62%,rgba(5,14,24,0) 100%);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-weight:600;font-size:17px;letter-spacing:.06em;color:var(--cream)}
+.brand img{width:32px;height:32px;border-radius:50%;box-shadow:0 0 0 1px rgba(216,198,156,.4),0 4px 12px rgba(0,0,0,.45)}
+.site-nav{display:flex;align-items:center;gap:4px}
+.site-nav a{text-decoration:none;font-size:14px;color:#d5dfea;padding:8px 13px;border-radius:999px;transition:background .2s,color .2s}
+.site-nav a:hover{background:rgba(255,255,255,.08);color:#fff}
+
+/* ───────── 히어로 ───────── */
+.hero{
+  position:relative;isolation:isolate;overflow:hidden;
+  display:flex;align-items:center;
+  min-height:clamp(580px,90svh,920px);
+  padding:106px 0 80px;
+  background:var(--night-1);
+}
+.hero-inner{position:relative;z-index:2;width:min(1120px,100% - 44px);margin-inline:auto}
+.hero-copy{max-width:660px}
+.hero-media{
+  position:absolute;inset:0;z-index:-2;
+  background:url("hero-2027.png") center/cover no-repeat;
+}
+.hero-shade{
+  position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    linear-gradient(90deg,rgba(5,13,24,.96) 0%,rgba(5,13,24,.9) 25%,rgba(5,13,24,.62) 45%,rgba(5,13,24,.2) 64%,rgba(5,13,24,0) 82%),
+    linear-gradient(180deg,rgba(5,13,24,.62) 0%,rgba(5,13,24,.05) 20%,rgba(5,13,24,0) 68%,rgba(5,14,24,.94) 100%);
+}
+.hero-year{
+  display:flex;align-items:center;gap:12px;margin:0 0 24px;
+  font-family:var(--serif);font-weight:500;font-size:clamp(15px,1.5vw,19px);
+  letter-spacing:.24em;color:#f3ead3;
+  text-shadow:0 1px 14px rgba(0,10,22,.6);
+}
+.seal{
+  display:inline-flex;flex-direction:column;align-items:center;justify-content:center;
+  width:32px;padding:5px 0;border-radius:6px;
+  background:linear-gradient(180deg,#d04b43,#ac3731);
+  border:1px solid rgba(255,236,226,.6);
+  box-shadow:0 3px 12px rgba(0,0,0,.4);
+  font-family:var(--serif);font-weight:700;font-size:12px;line-height:1.02;letter-spacing:0;color:#fff6f0;
+}
+.seal span{display:block}
+.hero-brand{
+  margin:0 0 14px;font-family:var(--serif);font-weight:600;
+  font-size:clamp(19px,2.1vw,26px);letter-spacing:.1em;color:#eadfc4;
+  text-shadow:0 1px 16px rgba(0,10,22,.65);
+}
+.hero h1{
+  margin:0;font-family:var(--serif);font-weight:700;
+  font-size:clamp(36px,5.5vw,68px);line-height:1.24;letter-spacing:.005em;
+  color:#fcf8ef;text-shadow:0 2px 30px rgba(0,8,20,.6);
+}
+.hero h1 .line{display:inline-block}
+.hero-rule{width:46px;height:1px;margin:26px 0 20px;background:linear-gradient(90deg,var(--gold),rgba(216,198,156,0))}
+.hero-lead{
+  margin:0;max-width:30em;
+  font-size:clamp(15px,1.5vw,19px);font-weight:400;line-height:1.8;letter-spacing:.01em;
+  color:#dfe7f0;text-shadow:0 1px 16px rgba(0,10,22,.65);
+}
+.scroll-hint{
+  position:absolute;left:50%;bottom:24px;transform:translateX(-50%);z-index:3;
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+  color:#cbd7e4;opacity:.78;text-decoration:none;
+  font-size:11px;letter-spacing:.24em;
+}
+.scroll-hint svg{width:18px;height:18px;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0);opacity:.55}50%{transform:translateY(5px);opacity:1}}
+
+/* 로드 시 히어로 텍스트 은은하게 */
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero-copy>*{animation:rise .9s cubic-bezier(.22,.61,.36,1) both}
+.hero-copy>*:nth-child(1){animation-delay:.05s}
+.hero-copy>*:nth-child(2){animation-delay:.16s}
+.hero-copy>*:nth-child(3){animation-delay:.27s}
+.hero-copy>*:nth-child(4){animation-delay:.34s}
+.hero-copy>*:nth-child(5){animation-delay:.42s}
+.hero-copy>*:nth-child(6){animation-delay:.5s}
+
+/* ───────── 공통 섹션 ───────── */
+.section{position:relative;padding:clamp(64px,8.5vw,108px) 0}
+.kicker{
+  display:inline-flex;align-items:center;gap:10px;margin:0 0 12px;
+  font-family:var(--serif);font-weight:500;font-size:13px;letter-spacing:.26em;color:var(--gold);
+}
+.kicker::before,.kicker::after{content:"";width:20px;height:1px;background:rgba(216,198,156,.55)}
+.section h2{
+  margin:0 0 12px;font-family:var(--serif);font-weight:600;
+  font-size:clamp(26px,3.2vw,38px);line-height:1.35;letter-spacing:.01em;color:#f7f2e5;
+}
+.section .sub{margin:0;font-size:15px;color:var(--muted);line-height:1.75}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .75s ease,transform .75s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ───────── 바로가기 ───────── */
+#links{padding-top:clamp(48px,6vw,76px)}
+.links-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.link-card{
+  position:relative;display:flex;flex-direction:column;gap:16px;
+  padding:24px 22px 22px;border-radius:var(--radius);text-decoration:none;color:inherit;
+  background:linear-gradient(165deg,rgba(255,255,255,.085),rgba(255,255,255,.026));
+  border:1px solid var(--gold-line);
+  box-shadow:0 14px 32px -20px rgba(0,0,0,.65);
+  transition:transform .28s ease,border-color .28s ease,background .28s ease,box-shadow .28s ease;
+  overflow:hidden;
+}
+.link-card:hover,.link-card:focus-visible{
+  transform:translateY(-4px);border-color:rgba(216,198,156,.62);
+  background:linear-gradient(165deg,rgba(255,255,255,.12),rgba(255,255,255,.042));
+  box-shadow:0 22px 44px -22px rgba(0,0,0,.8);
+}
+.link-icon{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:0 0 auto;
+  background:rgba(216,198,156,.12);border:1px solid rgba(216,198,156,.3);color:#ead9b0;
+}
+.link-icon svg{width:24px;height:24px}
+.link-text{display:block;min-width:0}
+.link-title{display:block;font-family:var(--serif);font-weight:600;font-size:19px;letter-spacing:.02em;line-height:1.4;color:#f8f3e7}
+.link-desc{display:block;margin-top:5px;font-size:13.5px;line-height:1.55;color:var(--muted)}
+.link-arrow{position:absolute;top:20px;right:20px;width:19px;height:19px;color:rgba(216,198,156,.72);transition:transform .28s ease,color .28s ease}
+.link-card:hover .link-arrow{transform:translate(2px,-2px);color:var(--gold-hi)}
+.link-card.featured{
+  background:linear-gradient(160deg,rgba(233,167,180,.18),rgba(255,255,255,.045) 46%,rgba(255,255,255,.026));
+  border-color:rgba(233,167,180,.4);
+}
+.link-card.featured .link-icon{background:rgba(233,167,180,.18);border-color:rgba(233,167,180,.44);color:#f7cfd7}
+
+/* ───────── 법회 안내 ───────── */
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+.info-card{
+  padding:30px 28px;border-radius:var(--radius);
+  background:linear-gradient(165deg,rgba(255,255,255,.066),rgba(255,255,255,.02));
+  border:1px solid var(--gold-line);
+}
+.info-icon{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:rgba(216,198,156,.11);border:1px solid rgba(216,198,156,.28);color:#ead9b0;
+}
+.info-icon svg{width:23px;height:23px}
+.info-card h3{
+  display:flex;align-items:center;gap:10px;margin:16px 0 4px;
+  font-family:var(--serif);font-weight:600;font-size:20px;letter-spacing:.04em;color:#f7f2e5;
+}
+.info-card .big{
+  margin:6px 0 4px;font-family:var(--serif);font-weight:500;
+  font-size:clamp(21px,2.2vw,26px);line-height:1.45;color:#f2e7cd;
+}
+.info-card p{margin:6px 0 0;font-size:14.5px;color:var(--muted);line-height:1.75}
+.inline-link{
+  display:inline-flex;align-items:center;gap:6px;margin-top:16px;
+  font-size:14px;color:var(--gold-hi);text-decoration:none;
+  border-bottom:1px solid rgba(216,198,156,.4);padding-bottom:2px;
+  transition:border-color .2s,color .2s;
+}
+.inline-link:hover{border-color:var(--gold-hi);color:#fff}
+.inline-link svg{width:15px;height:15px}
+.dharma-list{list-style:none;margin:14px 0 0;padding:0}
+.dharma-list li{
+  display:flex;align-items:baseline;gap:12px;padding:11px 0;
+  border-bottom:1px dashed rgba(216,198,156,.16);
+  font-family:var(--serif);font-weight:500;font-size:17px;letter-spacing:.02em;color:#efe8d6;
+}
+.dharma-list li:last-child{border-bottom:0;padding-bottom:0}
+.dharma-list li::before{
+  content:"";flex:0 0 auto;width:6px;height:6px;margin-top:.55em;
+  transform:rotate(45deg);background:rgba(216,198,156,.7);
+}
+.dharma-list .note{margin-left:auto;font-family:var(--sans);font-weight:400;font-size:13px;color:var(--muted);letter-spacing:0;text-align:right}
+
+/* ───────── 오시는 길 ───────── */
+.visit-card{
+  display:grid;grid-template-columns:1fr 1fr;margin-top:32px;
+  border-radius:24px;border:1px solid var(--gold-line);overflow:hidden;
+  background:linear-gradient(165deg,rgba(255,255,255,.07),rgba(255,255,255,.02));
+}
+.visit-col{padding:34px 32px}
+.visit-col + .visit-col{border-left:1px solid var(--gold-line)}
+.visit-col h3{
+  margin:16px 0 8px;font-family:var(--serif);font-weight:600;font-size:20px;
+  letter-spacing:.05em;color:#f7f2e5;
+}
+.addr{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(20px,2.1vw,25px);line-height:1.5;color:#f1e7d0}
+.addr .small{display:block;font-family:var(--sans);font-weight:400;font-size:15px;color:var(--muted);margin-top:4px}
+.phone-big{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--serif);font-weight:600;font-size:clamp(28px,3.3vw,40px);
+  letter-spacing:.02em;line-height:1.25;color:#f5ead0;text-decoration:none;
+  transition:color .2s;
+}
+.phone-big:hover{color:#fff8e4}
+.hours{margin:8px 0 0;font-size:14.5px;color:var(--muted)}
+.btn-ghost{
+  appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:42px;padding:9px 17px;margin-top:16px;
+  border-radius:999px;border:1px solid rgba(216,198,156,.4);
+  background:rgba(216,198,156,.08);color:var(--gold-hi);
+  font:inherit;font-size:13.5px;font-weight:500;letter-spacing:.02em;cursor:pointer;
+  transition:background .2s,border-color .2s,color .2s;
+}
+.btn-ghost:hover{background:rgba(216,198,156,.18)}
+.btn-ghost:active{transform:translateY(1px)}
+.btn-ghost.done{background:rgba(150,205,170,.2);border-color:rgba(150,205,170,.62);color:#d3eedd}
+.btn-ghost svg{width:16px;height:16px}
+
+/* ───────── QR 공유 ───────── */
+.qr-section{padding-bottom:clamp(72px,9vw,112px)}
+.qr-wrap{display:flex;flex-direction:column;align-items:center;text-align:center}
+.qr-wrap .kicker::after{display:none}
+.qr-frame{
+  margin:30px 0 0;padding:16px;border-radius:24px;background:#fff;
+  box-shadow:0 24px 60px -28px rgba(0,0,0,.85),0 0 0 1px rgba(216,198,156,.35),0 0 70px -18px rgba(216,198,156,.28);
+}
+.qr-frame img{width:clamp(180px,26vw,228px);height:auto;aspect-ratio:1/1}
+.qr-caption{margin:22px 0 0;font-size:15px;color:#cdd9e6;line-height:1.7}
+.qr-caption .url{
+  display:inline-block;font-weight:500;letter-spacing:.03em;color:var(--gold-hi);
+  font-family:var(--sans);
+}
+.qr-note{margin:8px 0 0;font-size:13px;color:var(--muted)}
+
+/* ───────── 푸터 ───────── */
+.site-footer{
+  border-top:1px solid rgba(216,198,156,.16);
+  padding:44px 0 52px;
+  background:linear-gradient(180deg,rgba(5,14,24,.4),rgba(4,11,19,.9));
+}
+.footer-inner{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.footer-mark{width:44px;height:44px;border-radius:50%;margin-bottom:8px;box-shadow:0 0 0 1px rgba(216,198,156,.35)}
+.footer-brand{margin:0;font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:.1em;color:#ece2c9}
+.footer-line{margin:0;font-size:13.5px;color:var(--muted);line-height:1.8}
+.footer-line a{color:#d9d2be;text-decoration:none}
+.footer-copy{margin:14px 0 0;font-family:var(--serif);font-size:12.5px;letter-spacing:.28em;color:rgba(216,198,156,.7)}
+
+/* ───────── 반응형 ───────── */
+@media (max-width:960px){
+  .links-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:780px){
+  .hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding:0}
+  .hero-inner{width:100%;padding:98px 22px 26px;background:radial-gradient(560px 300px at 50% 0%,rgba(40,80,116,.5),transparent 72%)}
+  .hero-copy{max-width:none}
+  .hero-media{position:relative;inset:auto;z-index:0;height:clamp(300px,52svh,470px);background-position:74% 50%}
+  .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#06111d 0%,rgba(6,17,29,0) 17%,rgba(6,17,29,0) 76%,#06111d 100%)}
+  .hero-shade{display:none}
+  .scroll-hint{display:none}
+  .info-grid{grid-template-columns:1fr}
+  .visit-card{grid-template-columns:1fr}
+  .visit-col{padding:28px 24px}
+  .visit-col + .visit-col{border-left:0;border-top:1px solid var(--gold-line)}
+  .site-nav{display:none}
+}
+@media (max-width:640px){
+  .wrap{width:min(1120px,100% - 36px)}
+  .links-grid{grid-template-columns:1fr;gap:12px;margin-top:26px}
+  .link-card{flex-direction:row;align-items:center;gap:14px;padding:15px 16px}
+  .link-icon{width:44px;height:44px}
+  .link-text{flex:1 1 auto}
+  .link-arrow{position:static;margin-left:auto;flex:0 0 auto}
+  .info-card{padding:26px 22px}
+  .hero-inner{padding-bottom:22px}
+  .site-header .wrap{height:60px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero-copy>*{animation:none}
+  .scroll-hint svg{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#links">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="김포 붓다정사 · 지월스님 홈페이지 맨 위로">
+      <img src="icon-192.png" alt="" width="32" height="32">
+      <span>김포 붓다정사</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 안내">
+      <a href="#links">바로가기</a>
+      <a href="#dharma">법회 안내</a>
+      <a href="#visit">오시는 길</a>
+      <a href="#qr">QR 공유</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ───────── 히어로 ───────── -->
+  <section class="hero" aria-label="2027 정미년 새해 인사">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="hero-year"><span>2027 · 丁未年</span><span class="seal" aria-label="낙관 丁未"><span>丁</span><span>未</span></span></p>
+        <p class="hero-brand">김포 붓다정사 · 지월스님</p>
+        <h1><span class="line">고요한 달빛처럼</span><br><span class="line">평온한 새해</span></h1>
+        <div class="hero-rule" aria-hidden="true"></div>
+        <p class="hero-lead">올 한 해도 건강과 평안이 늘 함께하시길 바랍니다</p>
+      </div>
+    </div>
+    <div class="hero-media" role="img" aria-label="달빛이 내려앉은 밤 연못과 분홍 연꽃 수채화"></div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <a class="scroll-hint" href="#links" aria-label="바로가기로 내려가기">
+      <span>SCROLL</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </a>
+  </section>
+
+  <!-- ───────── 바로가기 ───────── -->
+  <section class="section" id="links" aria-labelledby="links-title">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="kicker">바로가기</p>
+        <h2 id="links-title">붓다정사와 이어지는 곳</h2>
+        <p class="sub">매일의 법문과 마음을 고요히 하는 곳들이에요. 버튼을 누르면 새 창에서 열려요.</p>
+      </div>
+
+      <div class="links-grid reveal">
+        <a class="link-card featured" href="https://buddhajeongsa.github.io/meditation/" target="_blank" rel="noopener noreferrer">
+          <span class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1"/><circle cx="12" cy="8" r="2"/><path d="M12 10v12"/><path d="M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5Z"/><path d="M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5Z"/></svg>
+          </span>
+          <span class="link-text">
+            <span class="link-title">무료 명상 웹앱</span>
+            <span class="link-desc">숨 고르기 · 오늘의 사띠 · 마음 연등</span>
+          </span>
+          <span class="link-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </span>
+        </a>
+
+        <a class="link-card" href="https://www.youtube.com/@붓다정사" target="_blank" rel="noopener noreferrer">
+          <span class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+          </span>
+          <span class="link-text">
+            <span class="link-title">유튜브 ‘붓다정사’</span>
+            <span class="link-desc">지월스님 법문 영상과 쇼츠</span>
+          </span>
+          <span class="link-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </span>
+        </a>
+
+        <a class="link-card" href="https://www.instagram.com/sky147259/" target="_blank" rel="noopener noreferrer">
+          <span class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </span>
+          <span class="link-text">
+            <span class="link-title">인스타그램</span>
+            <span class="link-desc">@sky147259 · 마음의 정원</span>
+          </span>
+          <span class="link-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </span>
+        </a>
+
+        <a class="link-card" href="https://blog.naver.com/wmtld" target="_blank" rel="noopener noreferrer">
+          <span class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/></svg>
+          </span>
+          <span class="link-text">
+            <span class="link-title">네이버 블로그</span>
+            <span class="link-desc">지월스님의 아침 글</span>
+          </span>
+          <span class="link-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── 법회 안내 ───────── -->
+  <section class="section" id="dharma" aria-labelledby="dharma-title">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="kicker">법회 · 사찰 안내</p>
+        <h2 id="dharma-title">김포 붓다정사</h2>
+        <p class="sub">대한불교 조계종 송광사 분원 · 지월스님과 함께하는 법회에 오세요.</p>
+      </div>
+
+      <div class="info-grid reveal">
+        <article class="info-card">
+          <span class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v8"/><path d="m4.93 10.93 1.41 1.41"/><path d="M2 18h2"/><path d="M20 18h2"/><path d="m19.07 10.93-1.41 1.41"/><path d="M22 22H2"/><path d="m8 6 4-4 4 4"/><path d="M16 18a4 4 0 0 0-8 0"/></svg>
+          </span>
+          <h3>매일 아침</h3>
+          <p class="big">지월스님의 오늘의 금강경</p>
+          <p>매일 아침 YouTube Shorts로 전해 드려요.</p>
+          <a class="inline-link" href="https://www.youtube.com/@붓다정사" target="_blank" rel="noopener noreferrer">
+            유튜브에서 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </article>
+
+        <article class="info-card">
+          <span class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></svg>
+          </span>
+          <h3>정기 법회</h3>
+          <ul class="dharma-list">
+            <li>일요법회</li>
+            <li>초하루 신중기도</li>
+            <li>절기 기도<span class="note">동지 · 백중</span></li>
+            <li>성지순례</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── 오시는 길 ───────── -->
+  <section class="section" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="kicker">오시는 길</p>
+        <h2 id="visit-title">오시는 길 · 종무소 안내</h2>
+        <p class="sub">처음 오시는 분도 편하게 문의해 주세요.</p>
+      </div>
+
+      <div class="visit-card reveal">
+        <div class="visit-col">
+          <span class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <h3>주소</h3>
+          <p class="addr">경기도 김포시 풍무로 111<span class="small">신안상가 3층</span></p>
+          <button class="btn-ghost" type="button" data-copy="경기도 김포시 풍무로 111 (신안상가 3층)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+            <span class="btn-label">주소 복사</span>
+          </button>
+        </div>
+
+        <div class="visit-col">
+          <span class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+          <h3>종무소 문의</h3>
+          <a class="phone-big" href="tel:0319875268" aria-label="종무소 031-987-5268 전화 걸기">031-987-5268</a>
+          <p class="hours">오전 9시 ~ 오후 5시 · 번호를 누르면 바로 전화가 연결돼요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── QR 공유 ───────── -->
+  <section class="section qr-section" id="qr" aria-labelledby="qr-title">
+    <div class="wrap qr-wrap">
+      <div class="reveal" style="display:flex;flex-direction:column;align-items:center">
+        <p class="kicker">공유 QR</p>
+        <h2 id="qr-title">이 홈페이지를 함께 나눠 주세요</h2>
+        <figure class="qr-frame">
+          <img src="qr-home.png" alt="김포 붓다정사 홈페이지 https://buddhajeongsa.github.io/ 로 연결되는 QR 코드" width="228" height="228" loading="lazy">
+        </figure>
+        <p class="qr-caption">휴대폰 카메라로 비추면 바로 열려요 · <span class="url">buddhajeongsa.github.io</span></p>
+        <p class="qr-note">인쇄하거나 안내문에 붙여 두셔도 좋아요.</p>
+        <button class="btn-ghost" type="button" data-copy="https://buddhajeongsa.github.io/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+          <span class="btn-label">주소 복사</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img class="footer-mark" src="icon-192.png" alt="" width="44" height="44" loading="lazy">
+    <p class="footer-brand">김포 붓다정사 · 지월스님</p>
+    <p class="footer-line">대한불교 조계종 송광사 분원</p>
+    <p class="footer-line">경기도 김포시 풍무로 111 (신안상가 3층) · 종무소 <a href="tel:0319875268">031-987-5268</a> (오전 9시~오후 5시)</p>
+    <p class="footer-copy">2027 · 丁未年</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 복사 버튼
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy');
+      var label = btn.querySelector('.btn-label');
+      var old = label ? label.textContent : '';
+      function show(ok){
+        btn.classList.toggle('done', ok);
+        if(label) label.textContent = ok ? '복사했어요' : '복사가 안 됐어요';
+        clearTimeout(btn._t);
+        btn._t = setTimeout(function(){
+          btn.classList.remove('done');
+          if(label) label.textContent = old;
+        }, 1800);
+      }
+      if(navigator.clipboard && window.isSecureContext){
+        navigator.clipboard.writeText(text).then(function(){ show(true); }, function(){ fallback(); });
+      } else { fallback(); }
+      function fallback(){
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = text; ta.setAttribute('readonly','');
+          ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
+          var ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          show(ok);
+        }catch(e){ show(false); }
+      }
+    });
+  });
+
+  // 스크롤 나타남
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold: .12, rootMargin: '0px 0px -6% 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
