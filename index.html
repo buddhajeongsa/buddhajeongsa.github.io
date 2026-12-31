@@ -81,6 +81,7 @@ svg{display:block}
   -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
 }
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.site-header.scrolled{background:rgba(5,14,23,.88);border-bottom:1px solid rgba(216,198,156,.14);box-shadow:0 8px 30px -18px rgba(0,0,0,.7)}
 .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-weight:600;font-size:17px;letter-spacing:.06em;color:var(--cream)}
 .brand img{width:32px;height:32px;border-radius:50%;box-shadow:0 0 0 1px rgba(216,198,156,.4),0 4px 12px rgba(0,0,0,.45)}
 .site-nav{display:flex;align-items:center;gap:4px}
@@ -590,6 +591,14 @@ svg{display:block}
       }
     });
   });
+
+  // 스크롤 시 헤더 배경을 살짝 채워 글자 가독성 유지
+  var header = document.querySelector('.site-header');
+  if(header){
+    var onScroll = function(){ header.classList.toggle('scrolled', window.scrollY > 24); };
+    window.addEventListener('scroll', onScroll, {passive:true});
+    onScroll();
+  }
 
   // 스크롤 나타남
   if('IntersectionObserver' in window){
